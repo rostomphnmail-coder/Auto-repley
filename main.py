@@ -15,9 +15,9 @@ from google import genai
 # ROSTOM AI BUSINESS ASSISTANT
 # ==============================
 
-BOT_TOKEN = os.getenv("BOT_TOKEN")
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+BOT_TOKEN = os.getenv("7508550934:AAHNXEHGKHDlnxq8fIaEBkfj7yFxlZYeOvE")
+GEMINI_API_KEY = os.getenv("AQ.Ab8RN6I4M4pguMbtjKXFXFgQYTIuRacKJubCjteb2gml0tLK3A")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 
 if not BOT_TOKEN or not GEMINI_API_KEY:
     raise RuntimeError("BOT_TOKEN or GEMINI_API_KEY missing!")
